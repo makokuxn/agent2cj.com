@@ -1,4 +1,6 @@
+
 <?php
+// this php file is not being used in the website as of current. This is here if the site is ever hosted on a non-static web hoster and we want to use a php backend.
 session_start();
 
 if (isset($_GET['logout'])) {
