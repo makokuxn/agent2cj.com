@@ -151,7 +151,7 @@
         });
 
         if (error) {
-            showError('Invalid username or password.');
+            showError(error.message); // Shows the real reason from Supabase
         }
 
         submitBtn.disabled = false;
